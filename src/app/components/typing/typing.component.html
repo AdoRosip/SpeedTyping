@@ -1,0 +1,12 @@
+<div class="container">
+    <div class="footer-container">
+        <h1>Speed Typing Test</h1>
+        <h3>Personal Best: {{personalBest}}</h3>
+    </div>
+    <div class="content">
+        @let t = (currentText$ | async);
+        @if(t){
+            {{t}}
+        }
+    </div>
+</div>

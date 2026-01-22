@@ -1,0 +1,5 @@
+[
+  { "id": "t1", "title": "Easy", "text": "The quick brown fox jumps over the lazy dog." },
+  { "id": "t2", "title": "Medium", "text": "Typing consistently is a skill you build through repetition and focus." },
+  { "id": "t3", "title": "Hard", "text": "Sphinx of black quartz, judge my vow; vexingly quick daft zebras jump!" }
+]

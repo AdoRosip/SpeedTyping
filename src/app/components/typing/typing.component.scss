@@ -1,0 +1,9 @@
+.footer-container { 
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-container h1,
+.footer-container h3 {
+    flex: 1;  /* Makes them grow to fill available space */
+}
